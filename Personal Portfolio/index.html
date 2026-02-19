@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hemavathi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- LinkedIn Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffe6f0;   /* Light Pink Background */
+        }
+
+        /* Hide sections initially */
+        .content-section {
+            display: none;
+            padding: 80px 20px;
+            text-align: center;
+            border: 2px solid #ff99cc;
+            margin: 40px;
+            border-radius: 15px;
+            background: #fff0f5;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: #ffb6d9;
+            color: #333;
+            border-bottom: 3px solid #ff66b2;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d6006e;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: #ffcce6;
+            color: #333;
+            padding: 20px;
+            border-bottom: 3px solid #ff66b2;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        .hero img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-top: 30px;
+            border: 4px solid #ff66b2;
+        }
+
+        .linkedin-box {
+            margin-top: 30px;
+        }
+
+        .linkedin-box a {
+            text-decoration: none;
+            background: #ff66b2;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .linkedin-box a:hover {
+            background: #d6006e;
+        }
+
+        /* Cards */
+        .card-box, .grid .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            border-radius: 10px;
+            border: 2px solid #ff99cc;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .grid .card {
+            width: auto;
+        }
+
+        .resume-img {
+            width: 60%;
+            margin-top: 20px;
+            border-radius: 10px;
+            border: 3px solid #ff66b2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #ffb6d9;
+            color: #333;
+            border-top: 3px solid #ff66b2;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div><strong>Hemavathi</strong></div>
+    <ul>
+        <li><a href="#" onclick="showSection('about')">About</a></li>
+        <li><a href="#" onclick="showSection('education')">Education</a></li>
+        <li><a href="#" onclick="showSection('skills')">Skills</a></li>
+        <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+        <li><a href="#" onclick="showSection('resume')">Resume</a></li>
+        <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+
+    <h1>Hello, I'm Hemavathi Raasam</h1>
+
+    <p>
+        B.Tech Computer Science Engineering Student passionate about
+        Software Development, Web Technologies and Cloud Computing.
+        I build clean, responsive and user-focused applications
+        while continuously improving my technical expertise.
+    </p>
+
+    <img src="image1.jpg" alt="Profile Picture">
+
+    <div class="linkedin-box">
+        <a href="https://www.linkedin.com/in/hema-reddy-43b9212ba" target="_blank">
+            <i class="fab fa-linkedin"></i>
+            Connect with me on LinkedIn
+        </a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="content-section">
+    <h2>About Me</h2>
+    <p>
+        I am a dedicated Computer Science Engineering student
+        focused on developing scalable and efficient software solutions.
+    </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="content-section">
+    <h2>Education</h2>
+
+    <div class="card-box">
+        <h3>B.Tech – Computer Science Engineering</h3>
+        <p>MITS (2023 – 2027)</p>
+        <p>CGPA: 9.0</p>
+    </div>
+
+    <div class="card-box">
+        <h3>Intermediate – 98%</h3>
+    </div>
+
+    <div class="card-box">
+        <h3>Matriculation – 100%</h3>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="content-section">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+        <div class="card">Java</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">MySQL</div>
+        <div class="card">Artificial Intelligence</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="content-section">
+    <h2>Projects</h2>
+
+    <div class="card-box">
+        <h3>25+ Frontend Mini Projects</h3>
+    </div>
+
+    <div class="card-box">
+        <h3>Unity 3D Game Project</h3>
+    </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="content-section">
+    <h2>My Resume</h2>
+    <img src="Resume.jpeg" alt="Resume Image" class="resume-img">
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="content-section">
+    <h2>Contact</h2>
+    <p>Email: hemareddyhr894@gmail.com</p>
+    <p>Andhra Pradesh, India</p>
+</section>
+
+<footer>
+    © 2026 Hemavathi | All Rights Reserved
+</footer>
+
+<script>
+function showSection(sectionId) {
+
+    document.getElementById("hero").style.display = "none";
+
+    var sections = document.querySelectorAll(".content-section");
+    sections.forEach(function(section) {
+        section.style.display = "none";
+    });
+
+    document.getElementById(sectionId).style.display = "block";
+}
+</script>
+
+</body>
+</html>
